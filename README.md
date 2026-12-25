@@ -11,7 +11,7 @@
 
 ## 这是什么
 
-一个独立的 Windows x64 命令行程序，做一件事：
+一个独立的 Windows / Linux x64 命令行程序，做一件事：
 
 ```
 输入关键词 → 返回微信里能搜到的小程序列表
@@ -58,7 +58,7 @@ wx-search --store "D:/workbench/data/desktop/remote" --keyword 记账 --limit 5
 
 ## 使用前提
 
-1. Windows x64。
+1. Windows x64 或 Linux x64。
 2. 本机已有可用的微信小程序登录态（工作台登录后生成的 `data/desktop/remote/account.json`）。
 3. 能访问 `shortcloud.weixin.com:443`。
 
@@ -125,6 +125,7 @@ wx-search --store "D:/workbench/data/desktop/remote" --keyword 记账 --limit 5
 
 | 版本 | 内容 |
 |---|---|
+| 0.1.1 | 新增 Linux x64 编译发行版，与 Windows x64 同步发布 |
 | 0.1.0 | 首个发行版：关键词搜索、会话自动续期、单行 JSON 输出 |
 
 发行包见 [Releases](https://github.com/yiyihuohuo/wx-search-dist/releases)。
